@@ -1,0 +1,16 @@
+[project]
+name = "deep-learning-journey"
+version = "0.1.0"
+description = "A bunch of folders I created to track progress of my deep-learning-learning-journey"
+authors = [
+    {name = "cali",email = "calikraso16@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

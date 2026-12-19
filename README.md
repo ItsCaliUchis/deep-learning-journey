@@ -10,7 +10,6 @@ My goal is to understand how Deep Learning models work, learn to build neural ne
 
 ## Learning Roadmap
 
-- [ ] Mathematical foundations
 - [ ] Neural network fundamentals
 - [ ] PyTorch fundamentals
 - [ ] Multilayer Perceptrons (MLP)
